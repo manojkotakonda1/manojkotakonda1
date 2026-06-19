@@ -82,12 +82,24 @@
 🏢 Tata Consultancy Services (TCS) — Client: Humana
 📍 Hyderabad, India  |  🗓️ Feb 2022 – Oct 2025
 
-- Designed and developed automated UI test scripts using **Selenium WebDriver, Cucumber BDD, and POM** for enterprise web applications.
-- Built and maintained reusable automation frameworks for regression and functional testing in Agile environments.
-- Performed **API testing** using Postman and Rest Assured for backend service validation.
-- Logged and tracked defects using **qTest, Jira, and ALM**, coordinating closely with development teams on resolution.
-- Supported **CI/CD pipeline integration** using Jenkins and Maven for automated test execution and reporting.
-- Worked on **mobile testing & automation** using Appium across Android and iOS applications.
+a.Designed and developed automated UI test scripts using Selenium WebDriver, Cucumber BDD, and Page Object Model (POM) framework for enterprise web applications.
+b.Developed and maintained reusable automation frameworks for regression and functional testing in Agile environments.
+c.Performed API testing using Postman, Rest Assured for backend service validation.
+d.Executed manual, functional, integration, regression, and end-to-end testing during sprint cycles.
+e.Participated actively in Agile ceremonies including daily scrums, sprint planning, sprint reviews, retrospectives, and sprint demos.
+f.Collaborated with product owners, developers, and business teams to define acceptance criteria and prepare BDD test scenarios.
+g.Designed and maintained detailed test plans, test cases, traceability matrices, and regression suites for application validation.
+h.Investigated automation and manual test failures, and updated automation scripts to improve stability and coverage.
+i.Logged, tracked, and managed defects using qTest, Jira, and ALM, and coordinated with development teams for defect resolution.
+j.Executed browser compatibility and cross-platform testing across multiple environments and devices.
+k.Supported CI/CD pipeline integration using Jenkins and Maven for automated test execution and reporting.
+l.Worked with Git repositories and version control systems for maintaining automation codebase.
+m.Assisted in production defect analysis by replicating issues in lower environments and providing detailed issue walkthroughs to developers.
+n.Collaborated with DevOps teams to implement automated quality gates and improve continuous testing processes.
+o.Contributed to automation strategy improvements by identifying and automating repetitive validation tasks.
+p.Prepared and shared test execution reports, defect metrics, and testing status updates with QA leads and project stakeholders.
+q.Worked on mobile testing and automation using Appium for Android and iOS applications.
+r.Demonstrated strong communication, problem-solving, and collaboration skills while working in cross-functional Agile teams.
 
 ---
 
