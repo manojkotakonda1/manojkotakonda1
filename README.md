@@ -21,14 +21,15 @@
 
 ### 👨‍💻 About Me
 
-- 🎯 Automation Test Engineer with **3.8+ years** of experience in **Automation & Manual Testing** of web and mobile applications.
-- 🏢 Currently associated with **Tata Consultancy Services (TCS)**, working on the **Humana** account as an Automation Test Engineer & Test Management Tools Administrator.
-- 🧪 Strong hands-on expertise in **Selenium WebDriver**, **Page Object Model (POM)**, **TestNG**, and **Cucumber BDD**.
-- 📱 Experienced in **Mobile Automation Testing** using **Appium** for Android & iOS platforms.
-- 🔌 Skilled in **API Testing** — manual via **Postman** and automated via **Rest Assured**.
-- 🐞 Proficient with defect & test management tools — **Jira**, **qTest Manager (Admin)**, and **ALM (Admin)**.
-- 🔁 Experience integrating automation into **CI/CD pipelines** using **Jenkins** and **Maven**.
-- 🌱 Quick learner, adaptable, and committed to quality delivery in **Agile (Scrum)** teams.
+🎯 Automation Test Engineer with 3.8+ years of experience in Automation & Manual Testing of web, mobile applications Ana API Testing
+🏢 Previously with Tata Consultancy Services (TCS), working on the Humana account as an Automation Test Engineer & Test Management Tools Administrator (Feb 2022 – Oct 2025).
+🟢 Currently open to new opportunities in Automation/SDET roles — let's connect!
+🧪 Strong hands-on expertise in Selenium WebDriver, Page Object Model (POM), TestNG, and Cucumber BDD.
+📱 Experienced in Mobile Automation Testing using Appium for Android & iOS platforms.
+🔌 Skilled in API Testing — manual via Postman and automated via Rest Assured.
+🐞 Proficient with defect & test management tools — Jira, qTest Manager (Admin), and ALM (Admin).
+🔁 Experience integrating automation into CI/CD pipelines using Jenkins and Maven.
+🌱 Quick learner, adaptable, and committed to quality delivery in Agile (Scrum) teams.
 
 ---
 
@@ -37,10 +38,11 @@
 **Automation & Languages**
 <p>
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/POM-FF6C37?style=for-the-badge&logo=appium&logoColor=white" />
   <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" />
   <img src="https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge&logo=testinglibrary&logoColor=white" />
+  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" />
 </p>
 
 **API Testing**
